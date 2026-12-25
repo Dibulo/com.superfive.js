@@ -41,6 +41,15 @@ export function isInPlatformMode(): boolean {
 }
 
 /**
+ * Check if the game is running in training mode
+ *
+ * @returns True if the game is in training mode, false otherwise
+ */
+export function isTrainingMode(): boolean {
+  return getPlatformParam('training') === '1';
+}
+
+/**
  * Check if the game should start muted
  *
  * @returns True if the game should start muted, false otherwise

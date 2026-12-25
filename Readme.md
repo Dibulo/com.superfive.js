@@ -111,6 +111,20 @@ if (isInPlatformMode()) {
 }
 ```
 
+#### `isTrainingMode(): boolean`
+
+Checks if the game is running in training mode (`training=1`).
+
+**Returns:** `boolean` - `true` if running in training mode, `false` otherwise
+
+**Example:**
+```js
+if (isTrainingMode()) {
+  // Game is running in training mode
+  console.log('Training mode detected');
+}
+```
+
 #### `getDifficulty(): number`
 
 Gets the difficulty level set by the platform.
